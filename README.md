@@ -150,14 +150,6 @@ static/                CSS + JS (inkl. Web Playback SDK-Anbindung)
 .env.example           Vorlage für Zugangsdaten (kopieren nach .env)
 ```
 
-## GitHub-Hinweis
-
-`.env` und `.spotify_session.json` stehen in `.gitignore` und werden
-nie committet – darin stecken Client Secret und Zugangstoken. Vor dem
-Push kurz `git status` prüfen, falls ihr die `.gitignore` mal geändert
-habt.
-
-
 ## Spotify-Wiedergabe
 
 Die Jukebox verwendet **nicht mehr den Spotify Web Playback SDK**. Die Webseite spielt selbst keine Musik.
